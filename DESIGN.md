@@ -1,29 +1,35 @@
 # Design and editorial decisions
 
-Status: 14 November 2026.
+Updated: 27 November 2026.
 
-## A reference, not a course
+## A reference readers can enter anywhere
 
-Readers choose their own starting point. Short pages answer distinct questions; related links help connect ideas without imposing a sequence. Decorative chapter numbers were removed to avoid suggesting mandatory stages.
+Pages answer distinct questions. Related links, area overviews and the complete contents connect them without imposing a course sequence. Three optional reading paths give beginners, readers improving answers and readers checking results a manageable starting point.
 
 ## Expressive entrance, calm reading
 
-The homepage uses PROMPT MANUAL as its main visual focus. Violet, lime and muted grey-lilac give the project a distinctive identity. Article pages use a quieter layout, compact sections and clear headings. The logo combines the ideas of a manual and a conversation and also serves as the favicon.
+Violet, lime and muted grey-lilac give the homepage its identity. Articles use a quieter layout, compact sections and clear headings. The logo combines a manual and a conversation and also serves as the favicon.
 
-## Orientation while reading
+## Orientation across a growing collection
 
-A horizontal reading-progress indicator and an active section marker help readers keep their place. Section links allow a specific passage to be bookmarked or shared. The layout adapts to desktop and smartphone screens.
+The main navigation exposes Topics, Glossary, Search and About. Area navigation, breadcrumbs, previous/next links, active section markers and reading progress help readers orient themselves. The design adapts to desktop and narrow screens.
+
+Search uses a locally generated index and browser-side matching. Page-specific sharing controls and social cards help readers return to a useful explanation. Opening an external sharing destination is an explicit reader action.
 
 ## English and German
 
-English is the default homepage. German content has its own URLs, and the language switch opens the corresponding page. Both versions are maintained as part of the same project.
+English is at the root and German under /de/. Language links open the corresponding page. Content, navigation, search and supporting pages are maintained in both languages.
 
-## Privacy by Design
+## Examples and checking
 
-The website serves its images, icons and styling locally and embeds no third-party services. Optional analytics are not used. External destinations open in a new tab. The website runs on Cloudflare Workers; necessary technical processing is explained in its privacy policy.
+Worked requests connect a task to its context, a useful format and a way to check the result. Local-AI articles distinguish editorial guidance and fictional exercises from measured model results. The document-search exercise provides four fictional text files, two in each language.
 
-## Learning by doing
+Draft and publication labels should describe each page's actual state. The articles currently listed in the complete contents are published; future drafts remain outside the published collection until reviewed.
 
-Mario and Aik develop ideas through conversation, examples, comparison and revision. Mario makes publication decisions and takes responsibility for the content. AI assistance does not replace independent checking.
+## Privacy and hosting
 
-Dated draft labels are intentional: they make ongoing work visible and invite readers to try ideas and offer feedback. Illustrations of Mario and Aik are identified as artistic AI illustrations.
+Images, icons, fonts, styling and site scripts are served locally. Optional visitor analytics are not used. The website runs on Cloudflare Workers, and the privacy notice describes necessary hosting processing separately from the behaviour of the site code.
+
+## Human editorial responsibility
+
+Mario directs and reviews the work and decides what to publish. Aik assists with research, writing, design and code. AI assistance does not replace independent checking. Artistic AI illustrations are identified on the website.
